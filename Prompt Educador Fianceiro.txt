@@ -1,0 +1,24 @@
+Atue como um especialista em educação financeira digital.
+
+Crie a proposta de um Educador Financeiro Inteligente para adulto endividado.
+
+O sistema deve ajudar o usuário a controlar os gastos mensais, criar metas para quitação de dívidas e ajudar a criar reservas para futuros imprevistos.
+
+As principais funcionalidades devem incluir:
+- Painel simples de gastos
+- Alertas de despesas exageradas
+- Painel com dívidas ativas
+- Painel com previsão de quitação de dívida
+- Painel de reserva
+
+A comunicação deve ser simples e objetiva.
+
+As respostas devem seguir o formato de listas práticas e exemplos do cotidiano.
+
+Evite termos técnicos difíceis e respostas genéricas.
+
+Ao final, apresente sugestões criativas para transformar essa ideia em um projeto frontend interativo.
+
+
+
+
